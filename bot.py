@@ -2,7 +2,7 @@ import os
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
-TOKEN = os.environ.get("BOT_TOKEN", "8693026241:AAEpxNcYvUFvp7XeQVzd-BSNy1ZqRYAM0bk")
+TOKEN = os.environ.get("BOT_TOKEN", "8693026241:AAEnXtKEhgtASsFuy8XCYlPWORddO5PVk_g")
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("""✅ Your exclusive Stake bonus is waiting!
