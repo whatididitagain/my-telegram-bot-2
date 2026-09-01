@@ -13,7 +13,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 
 🔑 YOUR CODE
-[ BONUS2026 ]
+[ GEM ]
 
 
 🚀 3 SIMPLE STEPS
@@ -29,7 +29,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 until the bonus is applied to your account
 
 
-🔗 https://stake.com/?c=bonus2026&offer=bonus2026""")
+🔗 https://stake.com/?c=gem&offer=gem""")
 
 app = ApplicationBuilder().token(TOKEN).build()
 app.add_handler(CommandHandler("start", start))
