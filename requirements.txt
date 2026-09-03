@@ -1,1 +1,4 @@
 python-telegram-bot==20.3
+# anyio 4.15+ (вышла 02.09.2026) ломает импорт httpcore 0.17, от которого зависит
+# python-telegram-bot 20.3: "module 'anyio' has no attribute 'abc'". Держим старую ветку.
+anyio<4.15
